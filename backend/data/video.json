@@ -1,0 +1,4472 @@
+{
+  "partition": null,
+  "description": null,
+  "privacyMode": "Public",
+  "state": "Processed",
+  "accountId": "113684dd-64ee-468c-8ae1-59d4b16cf4f9",
+  "id": "ht89darckj",
+  "name": "SistemaDigestivo",
+  "userName": "Sebastian Caceres Cuenca",
+  "created": "2025-09-20T11:05:32.6366667+00:00",
+  "isOwned": true,
+  "isEditable": false,
+  "isBase": true,
+  "durationInSeconds": 181,
+  "duration": "0:03:01.6399999",
+  "summarizedInsights": null,
+  "videos": [
+    {
+      "accountId": "113684dd-64ee-468c-8ae1-59d4b16cf4f9",
+      "id": "ht89darckj",
+      "state": "Processed",
+      "moderationState": "OK",
+      "reviewState": "None",
+      "privacyMode": "Public",
+      "processingProgress": "100%",
+      "failureMessage": "",
+      "externalId": null,
+      "externalUrl": null,
+      "metadata": null,
+      "insights": {
+        "version": "1.0.0.0",
+        "duration": "0:03:01.6399999",
+        "sourceLanguage": null,
+        "sourceLanguages": [
+          "en-US",
+          "de-DE"
+        ],
+        "language": null,
+        "languages": [
+          "en-US",
+          "de-DE"
+        ],
+        "transcript": [
+          {
+            "id": 1,
+            "text": "Have you ever wondered what happens in our body when we eat?",
+            "confidence": 0.9644,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:04.28",
+                "start": "0:00:00.48",
+                "end": "0:00:04.28"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "text": "To answer that, let's get to know our digestive system.",
+            "confidence": 0.964,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:05.6",
+                "adjustedEnd": "0:00:09.32",
+                "start": "0:00:05.6",
+                "end": "0:00:09.32"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "text": "The body cannot use food as we know it.",
+            "confidence": 0.9676,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:16.28",
+                "start": "0:00:13.76",
+                "end": "0:00:16.28"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "text": "It needs to modify it through digestion.",
+            "confidence": 0.9589,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:16.44",
+                "adjustedEnd": "0:00:19.28",
+                "start": "0:00:16.44",
+                "end": "0:00:19.28"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "text": "Digesting is something like separating a food into the things that are good for us and discarding the things that are not.",
+            "confidence": 0.9667,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:19.48",
+                "adjustedEnd": "0:00:27.32",
+                "start": "0:00:19.48",
+                "end": "0:00:27.32"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "text": "We have many organs that help us.",
+            "confidence": 0.9671,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:27.52",
+                "adjustedEnd": "0:00:29.64",
+                "start": "0:00:27.52",
+                "end": "0:00:29.64"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "text": "They are the organs of the digestive system.",
+            "confidence": 0.9679,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:29.8",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:29.8",
+                "end": "0:00:32.44"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "text": "Our food follows a well defined path during which it is separated and dissolved.",
+            "confidence": 0.9484,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:32.68",
+                "adjustedEnd": "0:00:37.76",
+                "start": "0:00:32.68",
+                "end": "0:00:37.76"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "text": "What is the place where the food enters and begins to be crushed?",
+            "confidence": 0.9671,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:37.96",
+                "adjustedEnd": "0:00:41.88",
+                "start": "0:00:37.96",
+                "end": "0:00:41.88"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "text": "In the mouth, teacher.",
+            "confidence": 0.9314,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:42.04",
+                "adjustedEnd": "0:00:43.44",
+                "start": "0:00:42.04",
+                "end": "0:00:43.44"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "text": "Exactly first the teeth crush and grind and this is called mechanical digestion.",
+            "confidence": 0.9499,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:00:49.68",
+                "start": "0:00:44.08",
+                "end": "0:00:49.68"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "text": "But in the mouth there is also chemical digestion because the saliva which.",
+            "confidence": 0.9535,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:49.96",
+                "adjustedEnd": "0:00:54.88",
+                "start": "0:00:49.96",
+                "end": "0:00:54.88"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "text": "Is a citic help these pieces become software pass comed to blitz to the.",
+            "confidence": 0.0391,
+            "speakerId": 1,
+            "language": "de-DE",
+            "instances": [
+              {
+                "adjustedStart": "0:00:55.08",
+                "adjustedEnd": "0:00:59.88",
+                "start": "0:00:55.08",
+                "end": "0:00:59.88"
+              }
+            ]
+          },
+          {
+            "id": 14,
+            "text": "Pharynx and reach the esophagus as a kind of paste, and this paste more or less digested is called alimentary bolus, and the movements of the esophagus make this bolus mix until it reaches the stomach.",
+            "confidence": 0.91,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:00.04",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:01:00.04",
+                "end": "0:01:13.6"
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "text": "In the stomach, liquids much more acidic than those of the mouth are added, which are called gastric juices.",
+            "confidence": 0.9313,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              }
+            ]
+          },
+          {
+            "id": 16,
+            "text": "The stomach is also very muscular.",
+            "confidence": 0.961,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:21.08",
+                "adjustedEnd": "0:01:23.32",
+                "start": "0:01:21.08",
+                "end": "0:01:23.32"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "text": "It mixes and crumbles what arrives.",
+            "confidence": 0.9456,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:23.52",
+                "adjustedEnd": "0:01:25.88",
+                "start": "0:01:23.52",
+                "end": "0:01:25.88"
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "text": "And that kind of digestion would be?",
+            "confidence": 0.9644,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:26.12",
+                "adjustedEnd": "0:01:28.32",
+                "start": "0:01:26.12",
+                "end": "0:01:28.32"
+              }
+            ]
+          },
+          {
+            "id": 19,
+            "text": "Mechanically by the movement of these muscles, but also chemically by the gastric juices.",
+            "confidence": 0.9582,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:28.4",
+                "adjustedEnd": "0:01:34.32",
+                "start": "0:01:28.4",
+                "end": "0:01:34.32"
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "text": "Thus the stomach sends much smaller portions to the small intestine.",
+            "confidence": 0.9622,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:34.36",
+                "adjustedEnd": "0:01:39",
+                "start": "0:01:34.36",
+                "end": "0:01:39"
+              }
+            ]
+          },
+          {
+            "id": 21,
+            "text": "Now what has reached the intestine?",
+            "confidence": 0.9693,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:39.44",
+                "adjustedEnd": "0:01:41.44",
+                "start": "0:01:39.44",
+                "end": "0:01:41.44"
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "text": "What happens to the food bolus?",
+            "confidence": 0.9059,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:41.6",
+                "adjustedEnd": "0:01:43.52",
+                "start": "0:01:41.6",
+                "end": "0:01:43.52"
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "text": "Other juices are poured there, which come from 2 organs that are very close, the liver and the pancreas.",
+            "confidence": 0.9429,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:50.28",
+                "start": "0:01:44.08",
+                "end": "0:01:50.28"
+              }
+            ]
+          },
+          {
+            "id": 24,
+            "text": "Digestion is completed and nutrients are absorbed and distributed through the blood to the whole body.",
+            "confidence": 0.9715,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:50.44",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:50.44",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 25,
+            "text": "What is leftover is stripped of all water in the large intestine and is eliminated through the feces when we go to the bathroom.",
+            "confidence": 0.9272,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:58.64",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:01:58.64",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 26,
+            "text": "Matias.",
+            "confidence": 0.2494,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:08.04",
+                "adjustedEnd": "0:02:08.88",
+                "start": "0:02:08.04",
+                "end": "0:02:08.88"
+              }
+            ]
+          },
+          {
+            "id": 27,
+            "text": "Shall.",
+            "confidence": 0.9382,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:08.88",
+                "adjustedEnd": "0:02:09.12",
+                "start": "0:02:08.88",
+                "end": "0:02:09.12"
+              }
+            ]
+          },
+          {
+            "id": 28,
+            "text": "We prepare a fruit salad.",
+            "confidence": 0.9531,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:09.12",
+                "adjustedEnd": "0:02:10.6",
+                "start": "0:02:09.12",
+                "end": "0:02:10.6"
+              }
+            ]
+          },
+          {
+            "id": 29,
+            "text": "Yes.",
+            "confidence": 0.8956,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:11.04",
+                "adjustedEnd": "0:02:11.32",
+                "start": "0:02:11.04",
+                "end": "0:02:11.32"
+              }
+            ]
+          },
+          {
+            "id": 30,
+            "text": "What do I do?",
+            "confidence": 0.9775,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:11.32",
+                "adjustedEnd": "0:02:12.04",
+                "start": "0:02:11.32",
+                "end": "0:02:12.04"
+              }
+            ]
+          },
+          {
+            "id": 31,
+            "text": "I'll peel the apples.",
+            "confidence": 0.9629,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:12.12",
+                "adjustedEnd": "0:02:13.28",
+                "start": "0:02:12.12",
+                "end": "0:02:13.28"
+              }
+            ]
+          },
+          {
+            "id": 32,
+            "text": "And you?",
+            "confidence": 0.979,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:13.28",
+                "adjustedEnd": "0:02:13.56",
+                "start": "0:02:13.28",
+                "end": "0:02:13.56"
+              }
+            ]
+          },
+          {
+            "id": 33,
+            "text": "Peel the bananas, then cut them into slices.",
+            "confidence": 0.9475,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:13.56",
+                "adjustedEnd": "0:02:16.44",
+                "start": "0:02:13.56",
+                "end": "0:02:16.44"
+              }
+            ]
+          },
+          {
+            "id": 34,
+            "text": "You know, mom, cooking is like digesting.",
+            "confidence": 0.9037,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:16.84",
+                "adjustedEnd": "0:02:19.56",
+                "start": "0:02:16.84",
+                "end": "0:02:19.56"
+              }
+            ]
+          },
+          {
+            "id": 35,
+            "text": "How is it?",
+            "confidence": 0.9614,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:20.08",
+                "adjustedEnd": "0:02:20.76",
+                "start": "0:02:20.08",
+                "end": "0:02:20.76"
+              }
+            ]
+          },
+          {
+            "id": 36,
+            "text": "So first we get the food and take it to the kitchen.",
+            "confidence": 0.9727,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:20.88",
+                "adjustedEnd": "0:02:24.12",
+                "start": "0:02:20.88",
+                "end": "0:02:24.12"
+              }
+            ]
+          },
+          {
+            "id": 37,
+            "text": "Then we remove what we don't need, such as the peel.",
+            "confidence": 0.9703,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:24.36",
+                "adjustedEnd": "0:02:28",
+                "start": "0:02:24.36",
+                "end": "0:02:28"
+              }
+            ]
+          },
+          {
+            "id": 38,
+            "text": "We also process everything, cut it into pieces or boil it so that it is softer and we can assimilate it.",
+            "confidence": 0.966,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:28.28",
+                "adjustedEnd": "0:02:36.12",
+                "start": "0:02:28.28",
+                "end": "0:02:36.12"
+              }
+            ]
+          },
+          {
+            "id": 39,
+            "text": "Then we sit down to eat.",
+            "confidence": 0.9707,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:36.52",
+                "adjustedEnd": "0:02:38.2",
+                "start": "0:02:36.52",
+                "end": "0:02:38.2"
+              }
+            ]
+          },
+          {
+            "id": 40,
+            "text": "And finally.",
+            "confidence": 0.9585,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:38.8",
+                "adjustedEnd": "0:02:39.44",
+                "start": "0:02:38.8",
+                "end": "0:02:39.44"
+              }
+            ]
+          },
+          {
+            "id": 41,
+            "text": "We put the.",
+            "confidence": 0.9796,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:39.44",
+                "adjustedEnd": "0:02:39.96",
+                "start": "0:02:39.44",
+                "end": "0:02:39.96"
+              }
+            ]
+          },
+          {
+            "id": 42,
+            "text": "Garbage out on the street.",
+            "confidence": 0.9643,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:39.96",
+                "adjustedEnd": "0:02:41.44",
+                "start": "0:02:39.96",
+                "end": "0:02:41.44"
+              }
+            ]
+          },
+          {
+            "id": 43,
+            "text": "I agree with you, Mati.",
+            "confidence": 0.8684,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:41.92",
+                "adjustedEnd": "0:02:43.4",
+                "start": "0:02:41.92",
+                "end": "0:02:43.4"
+              }
+            ]
+          },
+          {
+            "id": 44,
+            "text": "But before you start, please wash your hands.",
+            "confidence": 0.9747,
+            "speakerId": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:43.52",
+                "adjustedEnd": "0:02:46.44",
+                "start": "0:02:43.52",
+                "end": "0:02:46.44"
+              }
+            ]
+          },
+          {
+            "id": 45,
+            "text": "I prefer Jelly.",
+            "confidence": 0.9325,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48.08",
+                "adjustedEnd": "0:02:49.36",
+                "start": "0:02:48.08",
+                "end": "0:02:49.36"
+              }
+            ]
+          },
+          {
+            "id": 46,
+            "text": "Click here to subscribe and tell us what is your favorite dessert.",
+            "confidence": 0.9489,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:50.24",
+                "adjustedEnd": "0:02:55.4",
+                "start": "0:02:50.24",
+                "end": "0:02:55.4"
+              }
+            ]
+          },
+          {
+            "id": 47,
+            "text": "Greetings to Steven Cueva Juegos, see you soon.",
+            "confidence": 0.7083,
+            "speakerId": 2,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:56.16",
+                "adjustedEnd": "0:02:59.68",
+                "start": "0:02:56.16",
+                "end": "0:02:59.68"
+              }
+            ]
+          }
+        ],
+        "ocr": [
+          {
+            "id": 1,
+            "text": "What are we going to learn today?",
+            "confidence": 0.9078,
+            "left": 622,
+            "top": 158,
+            "width": 580,
+            "height": 60,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:01",
+                "adjustedEnd": "0:00:05.04",
+                "start": "0:00:01",
+                "end": "0:00:05.04"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "text": "Digestive system",
+            "confidence": 0.998,
+            "left": 435,
+            "top": 67,
+            "width": 409,
+            "height": 48,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:01",
+                "adjustedEnd": "0:00:05.04",
+                "start": "0:00:01",
+                "end": "0:00:05.04"
+              },
+              {
+                "adjustedStart": "0:00:30",
+                "adjustedEnd": "0:00:37.04",
+                "start": "0:00:30",
+                "end": "0:00:37.04"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "text": "See also on:",
+            "confidence": 0.9183,
+            "left": 822,
+            "top": 82,
+            "width": 207,
+            "height": 25,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:02",
+                "adjustedEnd": "0:00:13.04",
+                "start": "0:00:02",
+                "end": "0:00:13.04"
+              },
+              {
+                "adjustedStart": "0:01:15",
+                "adjustedEnd": "0:01:24.04",
+                "start": "0:01:15",
+                "end": "0:01:24.04"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "text": "System",
+            "confidence": 0.998,
+            "left": 492,
+            "top": 263,
+            "width": 293,
+            "height": 62,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:10",
+                "adjustedEnd": "0:00:10.04",
+                "start": "0:00:10",
+                "end": "0:00:10.04"
+              },
+              {
+                "adjustedStart": "0:00:12",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:12",
+                "end": "0:00:21.04"
+              },
+              {
+                "adjustedStart": "0:00:26",
+                "adjustedEnd": "0:00:26.04",
+                "start": "0:00:26",
+                "end": "0:00:26.04"
+              },
+              {
+                "adjustedStart": "0:00:38",
+                "adjustedEnd": "0:00:41.04",
+                "start": "0:00:38",
+                "end": "0:00:41.04"
+              },
+              {
+                "adjustedStart": "0:00:44",
+                "adjustedEnd": "0:00:44.04",
+                "start": "0:00:44",
+                "end": "0:00:44.04"
+              },
+              {
+                "adjustedStart": "0:01:03",
+                "adjustedEnd": "0:01:04.04",
+                "start": "0:01:03",
+                "end": "0:01:04.04"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "text": "Digestive",
+            "confidence": 0.996,
+            "left": 472,
+            "top": 356,
+            "width": 339,
+            "height": 77,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:10",
+                "adjustedEnd": "0:00:10.04",
+                "start": "0:00:10",
+                "end": "0:00:10.04"
+              },
+              {
+                "adjustedStart": "0:00:12",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:12",
+                "end": "0:00:21.04"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "text": "AULA365",
+            "confidence": 0.998,
+            "left": 148,
+            "top": 23,
+            "width": 118,
+            "height": 26,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:11",
+                "adjustedEnd": "0:00:13.04",
+                "start": "0:00:11",
+                "end": "0:00:13.04"
+              },
+              {
+                "adjustedStart": "0:02:42",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:42",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "text": "digestive",
+            "confidence": 0.998,
+            "left": 324,
+            "top": 129,
+            "width": 311,
+            "height": 80,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:26",
+                "adjustedEnd": "0:00:26.04",
+                "start": "0:00:26",
+                "end": "0:00:26.04"
+              },
+              {
+                "adjustedStart": "0:00:38",
+                "adjustedEnd": "0:00:41.04",
+                "start": "0:00:38",
+                "end": "0:00:41.04"
+              },
+              {
+                "adjustedStart": "0:00:44",
+                "adjustedEnd": "0:00:44.04",
+                "start": "0:00:44",
+                "end": "0:00:44.04"
+              },
+              {
+                "adjustedStart": "0:01:03",
+                "adjustedEnd": "0:01:04.04",
+                "start": "0:01:03",
+                "end": "0:01:04.04"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "text": "Mechanical digestion",
+            "confidence": 0.9665,
+            "left": 107,
+            "top": 84,
+            "width": 477,
+            "height": 58,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:48",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:00:48",
+                "end": "0:01:02.04"
+              },
+              {
+                "adjustedStart": "0:01:28",
+                "adjustedEnd": "0:01:38.04",
+                "start": "0:01:28",
+                "end": "0:01:38.04"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "text": "Chemical digestion",
+            "confidence": 0.974,
+            "left": 426,
+            "top": 463,
+            "width": 423,
+            "height": 57,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:51",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:00:51",
+                "end": "0:01:02.04"
+              },
+              {
+                "adjustedStart": "0:01:31",
+                "adjustedEnd": "0:01:38.04",
+                "start": "0:01:31",
+                "end": "0:01:38.04"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "text": "Mouth",
+            "confidence": 0.996,
+            "left": 671,
+            "top": 110,
+            "width": 109,
+            "height": 36,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:58",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:00:58",
+                "end": "0:01:02.04"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "text": "Pharynx",
+            "confidence": 0.998,
+            "left": 1072,
+            "top": 143,
+            "width": 152,
+            "height": 42,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:00",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:01:00",
+                "end": "0:01:02.04"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "text": "Oesophagus",
+            "confidence": 0.96,
+            "left": 610,
+            "top": 315,
+            "width": 165,
+            "height": 44,
+            "angle": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:01",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:01:01",
+                "end": "0:01:02.04"
+              },
+              {
+                "adjustedStart": "0:01:10",
+                "adjustedEnd": "0:01:12.04",
+                "start": "0:01:10",
+                "end": "0:01:12.04"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "text": "Cud",
+            "confidence": 0.995,
+            "left": 405,
+            "top": 82,
+            "width": 474,
+            "height": 60,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:07",
+                "adjustedEnd": "0:01:07.04",
+                "start": "0:01:07",
+                "end": "0:01:07.04"
+              }
+            ]
+          },
+          {
+            "id": 14,
+            "text": "Gastric juices",
+            "confidence": 0.988,
+            "left": 109,
+            "top": 100,
+            "width": 361,
+            "height": 57,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:19",
+                "adjustedEnd": "0:01:25.04",
+                "start": "0:01:19",
+                "end": "0:01:25.04"
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "text": "Liver",
+            "confidence": 0.9,
+            "left": 104,
+            "top": 459,
+            "width": 173,
+            "height": 52,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:49",
+                "adjustedEnd": "0:01:50.04",
+                "start": "0:01:49",
+                "end": "0:01:50.04"
+              }
+            ]
+          },
+          {
+            "id": 16,
+            "text": "Pancreas",
+            "confidence": 0.912,
+            "left": 371,
+            "top": 459,
+            "width": 222,
+            "height": 45,
+            "angle": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:50",
+                "adjustedEnd": "0:01:50.04",
+                "start": "0:01:50",
+                "end": "0:01:50.04"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "text": "Delgado Intestine",
+            "confidence": 0.978,
+            "left": 118,
+            "top": 88,
+            "width": 395,
+            "height": 47,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:51",
+                "adjustedEnd": "0:01:56.04",
+                "start": "0:01:51",
+                "end": "0:01:56.04"
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "text": "Nutrients",
+            "confidence": 0.984,
+            "left": 310,
+            "top": 476,
+            "width": 179,
+            "height": 37,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:53",
+                "adjustedEnd": "0:01:59.04",
+                "start": "0:01:53",
+                "end": "0:01:59.04"
+              }
+            ]
+          },
+          {
+            "id": 19,
+            "text": "Large intestine",
+            "confidence": 0.9665,
+            "left": 453,
+            "top": 92,
+            "width": 376,
+            "height": 47,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:02",
+                "adjustedEnd": "0:02:05.04",
+                "start": "0:02:02",
+                "end": "0:02:05.04"
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "text": "Pre",
+            "confidence": 0.996,
+            "left": 66,
+            "top": 148,
+            "width": 47,
+            "height": 22,
+            "angle": 1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:47",
+                "adjustedEnd": "0:02:47.04",
+                "start": "0:02:47",
+                "end": "0:02:47.04"
+              }
+            ]
+          },
+          {
+            "id": 21,
+            "text": "Which one",
+            "confidence": 0.991,
+            "left": 570,
+            "top": 301,
+            "width": 70,
+            "height": 19,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:47",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:47",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "text": "your dessert",
+            "confidence": 0.995,
+            "left": 567,
+            "top": 322,
+            "width": 82,
+            "height": 15,
+            "angle": -1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:47",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:47",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "text": "FAVOURITE",
+            "confidence": 0.983,
+            "left": 396,
+            "top": 296,
+            "width": 287,
+            "height": 45,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:47",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:47",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 24,
+            "text": "Question of the day:",
+            "confidence": 0.9963,
+            "left": 372,
+            "top": 147,
+            "width": 188,
+            "height": 28,
+            "angle": -4,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 25,
+            "text": "+ CS. NATURAL",
+            "confidence": 0.994,
+            "left": 895,
+            "top": 133,
+            "width": 283,
+            "height": 44,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 26,
+            "text": "+ MATH",
+            "confidence": 0.987,
+            "left": 897,
+            "top": 227,
+            "width": 253,
+            "height": 50,
+            "angle": -1,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 27,
+            "text": "+ LANGUAGE",
+            "confidence": 0.9945,
+            "left": 898,
+            "top": 329,
+            "width": 161,
+            "height": 41,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 28,
+            "text": "+ CS. SOCIAL",
+            "confidence": 0.9937,
+            "left": 898,
+            "top": 422,
+            "width": 249,
+            "height": 46,
+            "angle": 0,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          }
+        ],
+        "keywords": [
+          {
+            "id": 1,
+            "text": "digestive system",
+            "confidence": 0.9847,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:05.6",
+                "adjustedEnd": "0:00:09.32",
+                "start": "0:00:05.6",
+                "end": "0:00:09.32"
+              },
+              {
+                "adjustedStart": "0:00:29.8",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:29.8",
+                "end": "0:00:32.44"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "text": "gastric juices",
+            "confidence": 0.976,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              },
+              {
+                "adjustedStart": "0:01:28.4",
+                "adjustedEnd": "0:01:34.32",
+                "start": "0:01:28.4",
+                "end": "0:01:34.32"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "text": "+ cs",
+            "confidence": 0.9303,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              },
+              {
+                "adjustedStart": "0:02:48",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:48",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "text": "intestine",
+            "confidence": 0.7514,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:34.36",
+                "adjustedEnd": "0:01:39",
+                "start": "0:01:34.36",
+                "end": "0:01:39"
+              },
+              {
+                "adjustedStart": "0:01:39.44",
+                "adjustedEnd": "0:01:41.44",
+                "start": "0:01:39.44",
+                "end": "0:01:41.44"
+              },
+              {
+                "adjustedStart": "0:01:58.64",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:01:58.64",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "text": "esophagus",
+            "confidence": 0.7217,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:00.04",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:01:00.04",
+                "end": "0:01:13.6"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "text": "juices",
+            "confidence": 0.7217,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              },
+              {
+                "adjustedStart": "0:01:28.4",
+                "adjustedEnd": "0:01:34.32",
+                "start": "0:01:28.4",
+                "end": "0:01:34.32"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:50.28",
+                "start": "0:01:44.08",
+                "end": "0:01:50.28"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "text": "food",
+            "confidence": 0.69,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:16.28",
+                "start": "0:00:13.76",
+                "end": "0:00:16.28"
+              },
+              {
+                "adjustedStart": "0:00:19.48",
+                "adjustedEnd": "0:00:27.32",
+                "start": "0:00:19.48",
+                "end": "0:00:27.32"
+              },
+              {
+                "adjustedStart": "0:00:32.68",
+                "adjustedEnd": "0:00:37.76",
+                "start": "0:00:32.68",
+                "end": "0:00:37.76"
+              },
+              {
+                "adjustedStart": "0:00:37.96",
+                "adjustedEnd": "0:00:41.88",
+                "start": "0:00:37.96",
+                "end": "0:00:41.88"
+              },
+              {
+                "adjustedStart": "0:01:41.6",
+                "adjustedEnd": "0:01:43.52",
+                "start": "0:01:41.6",
+                "end": "0:01:43.52"
+              },
+              {
+                "adjustedStart": "0:02:20.88",
+                "adjustedEnd": "0:02:24.12",
+                "start": "0:02:20.88",
+                "end": "0:02:24.12"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "text": "digestion",
+            "confidence": 0.6734,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:16.44",
+                "adjustedEnd": "0:00:19.28",
+                "start": "0:00:16.44",
+                "end": "0:00:19.28"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:00:49.68",
+                "start": "0:00:44.08",
+                "end": "0:00:49.68"
+              },
+              {
+                "adjustedStart": "0:00:49.96",
+                "adjustedEnd": "0:00:54.88",
+                "start": "0:00:49.96",
+                "end": "0:00:54.88"
+              },
+              {
+                "adjustedStart": "0:01:26.12",
+                "adjustedEnd": "0:01:28.32",
+                "start": "0:01:26.12",
+                "end": "0:01:28.32"
+              },
+              {
+                "adjustedStart": "0:01:50.44",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:50.44",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "text": "stomach",
+            "confidence": 0.6734,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:00.04",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:01:00.04",
+                "end": "0:01:13.6"
+              },
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              },
+              {
+                "adjustedStart": "0:01:21.08",
+                "adjustedEnd": "0:01:23.32",
+                "start": "0:01:21.08",
+                "end": "0:01:23.32"
+              },
+              {
+                "adjustedStart": "0:01:34.36",
+                "adjustedEnd": "0:01:39",
+                "start": "0:01:34.36",
+                "end": "0:01:39"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "text": "digestivo",
+            "confidence": 0.6462,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:01",
+                "adjustedEnd": "0:00:05.04",
+                "start": "0:00:01",
+                "end": "0:00:05.04"
+              },
+              {
+                "adjustedStart": "0:00:10",
+                "adjustedEnd": "0:00:10.04",
+                "start": "0:00:10",
+                "end": "0:00:10.04"
+              },
+              {
+                "adjustedStart": "0:00:26",
+                "adjustedEnd": "0:00:26.04",
+                "start": "0:00:26",
+                "end": "0:00:26.04"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "text": "sistema",
+            "confidence": 0.637,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:01",
+                "adjustedEnd": "0:00:05.04",
+                "start": "0:00:01",
+                "end": "0:00:05.04"
+              },
+              {
+                "adjustedStart": "0:00:10",
+                "adjustedEnd": "0:00:10.04",
+                "start": "0:00:10",
+                "end": "0:00:10.04"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "text": "body",
+            "confidence": 0.6211,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:04.28",
+                "start": "0:00:00.48",
+                "end": "0:00:04.28"
+              },
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:16.28",
+                "start": "0:00:13.76",
+                "end": "0:00:16.28"
+              },
+              {
+                "adjustedStart": "0:01:50.44",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:50.44",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "text": "digesting",
+            "confidence": 0.6211,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:19.48",
+                "adjustedEnd": "0:00:27.32",
+                "start": "0:00:19.48",
+                "end": "0:00:27.32"
+              },
+              {
+                "adjustedStart": "0:02:16.84",
+                "adjustedEnd": "0:02:19.56",
+                "start": "0:02:16.84",
+                "end": "0:02:19.56"
+              }
+            ]
+          },
+          {
+            "id": 14,
+            "text": "organs",
+            "confidence": 0.6211,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:27.52",
+                "adjustedEnd": "0:00:29.64",
+                "start": "0:00:27.52",
+                "end": "0:00:29.64"
+              },
+              {
+                "adjustedStart": "0:00:29.8",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:29.8",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:50.28",
+                "start": "0:01:44.08",
+                "end": "0:01:50.28"
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "text": "mouth",
+            "confidence": 0.6211,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:42.04",
+                "adjustedEnd": "0:00:43.44",
+                "start": "0:00:42.04",
+                "end": "0:00:43.44"
+              },
+              {
+                "adjustedStart": "0:00:49.96",
+                "adjustedEnd": "0:00:54.88",
+                "start": "0:00:49.96",
+                "end": "0:00:54.88"
+              },
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              }
+            ]
+          }
+        ],
+        "topics": [
+          {
+            "id": 1,
+            "name": "Health",
+            "referenceId": "Health and Wellbeing/Health",
+            "fullName": "Health and Wellbeing/Health",
+            "referenceType": "VideoIndexer",
+            "iptcName": "health/public health",
+            "confidence": 0.9911,
+            "iabName": "Medical Health",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:00.48",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:00:44.08",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Medicine and Healthcare",
+            "referenceId": "Health and Wellbeing/Medicine and Healthcare",
+            "fullName": "Health and Wellbeing/Medicine and Healthcare",
+            "referenceType": "VideoIndexer",
+            "iptcName": "science and technology/scientific research/medical research",
+            "confidence": 0.8739,
+            "iabName": "Medical Health",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:00.48",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:00:44.08",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "name": "Sports Nutrition",
+            "referenceId": "Health and Wellbeing/Nutrition/Sports Nutrition",
+            "fullName": "Health and Wellbeing/Nutrition/Sports Nutrition",
+            "referenceType": "VideoIndexer",
+            "iptcName": "sport/sports coaching",
+            "confidence": 0.6241,
+            "iabName": "Medical Health",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:13.76",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:44.08",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "name": "Healthy Eating",
+            "referenceId": "Health and Wellbeing/Healthy Living/Healthy Eating",
+            "fullName": "Health and Wellbeing/Healthy Living/Healthy Eating",
+            "referenceType": "VideoIndexer",
+            "iptcName": "health/disease and condition/mental health/eating disorder",
+            "confidence": 0.6036,
+            "iabName": "Medical Health",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:13.76",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:44.08",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "name": "Digestive system",
+            "referenceId": "Category:Digestive_system",
+            "referenceUrl": "https://en.wikipedia.org/wiki/Category:Digestive_system",
+            "referenceType": "Wikipedia",
+            "confidence": 0.5998,
+            "iabName": null,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:16.44",
+                "adjustedEnd": "0:00:19.28",
+                "start": "0:00:16.44",
+                "end": "0:00:19.28"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:00:44.08",
+                "end": "0:01:13.6"
+              },
+              {
+                "adjustedStart": "0:01:26.12",
+                "adjustedEnd": "0:01:28.32",
+                "start": "0:01:26.12",
+                "end": "0:01:28.32"
+              },
+              {
+                "adjustedStart": "0:01:50.44",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:50.44",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "name": "Human Biology",
+            "referenceId": "Science/Human Biology",
+            "fullName": "Science/Human Biology",
+            "referenceType": "VideoIndexer",
+            "iptcName": "science and technology/natural science/biology",
+            "confidence": 0.594,
+            "iabName": "Science",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:00.48",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:00:59.88",
+                "start": "0:00:44.08",
+                "end": "0:00:59.88"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:44.08",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "name": "Biochemistry",
+            "referenceId": "Science/Chemistry/Biochemistry",
+            "fullName": "Science/Chemistry/Biochemistry",
+            "referenceType": "VideoIndexer",
+            "iptcName": "science and technology/biomedical science/biotechnology",
+            "confidence": 0.5408,
+            "iabName": "Science",
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:13.76",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:13.88",
+                "end": "0:01:56.52"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "name": "Human head and neck",
+            "referenceId": "Category:Human_head_and_neck",
+            "referenceUrl": "https://en.wikipedia.org/wiki/Category:Human_head_and_neck",
+            "referenceType": "Wikipedia",
+            "confidence": 0.5401,
+            "iabName": null,
+            "language": "en-US",
+            "instances": [
+              {
+                "adjustedStart": "0:01:00",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:01:00",
+                "end": "0:01:13.6"
+              }
+            ]
+          }
+        ],
+        "labels": [
+          {
+            "id": 1,
+            "name": "text",
+            "referenceId": "communication/writing/text",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9656,
+                "adjustedStart": "0:00:01",
+                "adjustedEnd": "0:00:05.04",
+                "start": "0:00:01",
+                "end": "0:00:05.04"
+              },
+              {
+                "confidence": 0.9682,
+                "adjustedStart": "0:00:26",
+                "adjustedEnd": "0:00:26.04",
+                "start": "0:00:26",
+                "end": "0:00:26.04"
+              },
+              {
+                "confidence": 0.9823,
+                "adjustedStart": "0:00:30",
+                "adjustedEnd": "0:00:31.04",
+                "start": "0:00:30",
+                "end": "0:00:31.04"
+              },
+              {
+                "confidence": 0.9724,
+                "adjustedStart": "0:00:38",
+                "adjustedEnd": "0:00:38.04",
+                "start": "0:00:38",
+                "end": "0:00:38.04"
+              },
+              {
+                "confidence": 0.9652,
+                "adjustedStart": "0:00:40",
+                "adjustedEnd": "0:00:41.04",
+                "start": "0:00:40",
+                "end": "0:00:41.04"
+              },
+              {
+                "confidence": 0.975,
+                "adjustedStart": "0:00:44",
+                "adjustedEnd": "0:00:44.04",
+                "start": "0:00:44",
+                "end": "0:00:44.04"
+              },
+              {
+                "confidence": 0.9863,
+                "adjustedStart": "0:00:51",
+                "adjustedEnd": "0:01:04.04",
+                "start": "0:00:51",
+                "end": "0:01:04.04"
+              },
+              {
+                "confidence": 0.9917,
+                "adjustedStart": "0:01:19",
+                "adjustedEnd": "0:01:25.04",
+                "start": "0:01:19",
+                "end": "0:01:25.04"
+              },
+              {
+                "confidence": 0.9727,
+                "adjustedStart": "0:01:28",
+                "adjustedEnd": "0:01:38.04",
+                "start": "0:01:28",
+                "end": "0:01:38.04"
+              },
+              {
+                "confidence": 0.966,
+                "adjustedStart": "0:01:49",
+                "adjustedEnd": "0:01:57.04",
+                "start": "0:01:49",
+                "end": "0:01:57.04"
+              },
+              {
+                "confidence": 0.9912,
+                "adjustedStart": "0:01:59",
+                "adjustedEnd": "0:01:59.04",
+                "start": "0:01:59",
+                "end": "0:01:59.04"
+              },
+              {
+                "confidence": 0.9968,
+                "adjustedStart": "0:02:47",
+                "adjustedEnd": "0:03:01.04",
+                "start": "0:02:47",
+                "end": "0:03:01.04"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "cartoon",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9501,
+                "adjustedStart": "0:00:03",
+                "adjustedEnd": "0:00:03.04",
+                "start": "0:00:03",
+                "end": "0:00:03.04"
+              },
+              {
+                "confidence": 0.9637,
+                "adjustedStart": "0:00:40",
+                "adjustedEnd": "0:00:40.04",
+                "start": "0:00:40",
+                "end": "0:00:40.04"
+              },
+              {
+                "confidence": 0.9851,
+                "adjustedStart": "0:00:42",
+                "adjustedEnd": "0:00:43.04",
+                "start": "0:00:42",
+                "end": "0:00:43.04"
+              },
+              {
+                "confidence": 0.9612,
+                "adjustedStart": "0:01:08",
+                "adjustedEnd": "0:01:08.04",
+                "start": "0:01:08",
+                "end": "0:01:08.04"
+              },
+              {
+                "confidence": 0.9925,
+                "adjustedStart": "0:01:26",
+                "adjustedEnd": "0:01:27.04",
+                "start": "0:01:26",
+                "end": "0:01:27.04"
+              },
+              {
+                "confidence": 0.9704,
+                "adjustedStart": "0:01:43",
+                "adjustedEnd": "0:01:43.04",
+                "start": "0:01:43",
+                "end": "0:01:43.04"
+              },
+              {
+                "confidence": 0.9631,
+                "adjustedStart": "0:02:08",
+                "adjustedEnd": "0:02:09.04",
+                "start": "0:02:08",
+                "end": "0:02:09.04"
+              },
+              {
+                "confidence": 0.9655,
+                "adjustedStart": "0:02:40",
+                "adjustedEnd": "0:02:41.04",
+                "start": "0:02:40",
+                "end": "0:02:41.04"
+              },
+              {
+                "confidence": 0.9598,
+                "adjustedStart": "0:02:43",
+                "adjustedEnd": "0:02:43.04",
+                "start": "0:02:43",
+                "end": "0:02:43.04"
+              },
+              {
+                "confidence": 0.9641,
+                "adjustedStart": "0:02:45",
+                "adjustedEnd": "0:02:46.04",
+                "start": "0:02:45",
+                "end": "0:02:46.04"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "name": "furniture",
+            "referenceId": "furniture",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.985,
+                "adjustedStart": "0:00:14",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:14",
+                "end": "0:00:21.04"
+              },
+              {
+                "confidence": 0.961,
+                "adjustedStart": "0:02:39",
+                "adjustedEnd": "0:02:39.04",
+                "start": "0:02:39",
+                "end": "0:02:39.04"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "name": "wall",
+            "referenceId": "structure/wall",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9798,
+                "adjustedStart": "0:00:14",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:14",
+                "end": "0:00:21.04"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "name": "indoor",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9723,
+                "adjustedStart": "0:00:14",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:14",
+                "end": "0:00:21.04"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "name": "chair",
+            "referenceId": "instrumentality/furnishing/furniture/seat/chair",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9914,
+                "adjustedStart": "0:00:19",
+                "adjustedEnd": "0:00:21.04",
+                "start": "0:00:19",
+                "end": "0:00:21.04"
+              },
+              {
+                "confidence": 0.9644,
+                "adjustedStart": "0:02:39",
+                "adjustedEnd": "0:02:39.04",
+                "start": "0:02:39",
+                "end": "0:02:39.04"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "name": "clothing",
+            "referenceId": "consumer goods/clothing",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9697,
+                "adjustedStart": "0:00:26",
+                "adjustedEnd": "0:00:26.04",
+                "start": "0:00:26",
+                "end": "0:00:26.04"
+              },
+              {
+                "confidence": 0.9725,
+                "adjustedStart": "0:00:32",
+                "adjustedEnd": "0:00:41.04",
+                "start": "0:00:32",
+                "end": "0:00:41.04"
+              },
+              {
+                "confidence": 0.9655,
+                "adjustedStart": "0:00:44",
+                "adjustedEnd": "0:00:44.04",
+                "start": "0:00:44",
+                "end": "0:00:44.04"
+              },
+              {
+                "confidence": 0.9687,
+                "adjustedStart": "0:01:03",
+                "adjustedEnd": "0:01:04.04",
+                "start": "0:01:03",
+                "end": "0:01:04.04"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "name": "green",
+            "referenceId": "color/green",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9764,
+                "adjustedStart": "0:01:05",
+                "adjustedEnd": "0:01:05.04",
+                "start": "0:01:05",
+                "end": "0:01:05.04"
+              },
+              {
+                "confidence": 0.9553,
+                "adjustedStart": "0:02:23",
+                "adjustedEnd": "0:02:23.04",
+                "start": "0:02:23",
+                "end": "0:02:23.04"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "name": "anime",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9596,
+                "adjustedStart": "0:01:42",
+                "adjustedEnd": "0:01:42.04",
+                "start": "0:01:42",
+                "end": "0:01:42.04"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "name": "illustration",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9503,
+                "adjustedStart": "0:01:59",
+                "adjustedEnd": "0:01:59.04",
+                "start": "0:01:59",
+                "end": "0:01:59.04"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "name": "animated cartoon",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9517,
+                "adjustedStart": "0:02:15",
+                "adjustedEnd": "0:02:16.04",
+                "start": "0:02:15",
+                "end": "0:02:16.04"
+              },
+              {
+                "confidence": 0.9635,
+                "adjustedStart": "0:02:19",
+                "adjustedEnd": "0:02:20.04",
+                "start": "0:02:19",
+                "end": "0:02:20.04"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "name": "animation",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9532,
+                "adjustedStart": "0:02:18",
+                "adjustedEnd": "0:02:20.04",
+                "start": "0:02:18",
+                "end": "0:02:20.04"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "name": "fruit",
+            "referenceId": "plant/fruit",
+            "language": "en-US",
+            "instances": [
+              {
+                "confidence": 0.9773,
+                "adjustedStart": "0:02:24",
+                "adjustedEnd": "0:02:25.04",
+                "start": "0:02:24",
+                "end": "0:02:25.04"
+              }
+            ]
+          }
+        ],
+        "scenes": [
+          {
+            "id": 1,
+            "instances": [
+              {
+                "adjustedStart": "0:00:00",
+                "adjustedEnd": "0:00:13.32",
+                "start": "0:00:00",
+                "end": "0:00:13.32"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.32",
+                "adjustedEnd": "0:00:43.68",
+                "start": "0:00:13.32",
+                "end": "0:00:43.68"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "instances": [
+              {
+                "adjustedStart": "0:00:43.68",
+                "adjustedEnd": "0:01:07.36",
+                "start": "0:00:43.68",
+                "end": "0:01:07.36"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "instances": [
+              {
+                "adjustedStart": "0:01:07.36",
+                "adjustedEnd": "0:01:25.12",
+                "start": "0:01:07.36",
+                "end": "0:01:25.12"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "instances": [
+              {
+                "adjustedStart": "0:01:25.12",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:01:25.12",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "instances": [
+              {
+                "adjustedStart": "0:02:05.68",
+                "adjustedEnd": "0:02:07.52",
+                "start": "0:02:05.68",
+                "end": "0:02:07.52"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "instances": [
+              {
+                "adjustedStart": "0:02:07.52",
+                "adjustedEnd": "0:02:22.56",
+                "start": "0:02:07.52",
+                "end": "0:02:22.56"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "instances": [
+              {
+                "adjustedStart": "0:02:22.56",
+                "adjustedEnd": "0:02:39.72",
+                "start": "0:02:22.56",
+                "end": "0:02:39.72"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "instances": [
+              {
+                "adjustedStart": "0:02:39.72",
+                "adjustedEnd": "0:03:01.64",
+                "start": "0:02:39.72",
+                "end": "0:03:01.64"
+              }
+            ]
+          }
+        ],
+        "shots": [
+          {
+            "id": 1,
+            "keyFrames": [
+              {
+                "id": 1,
+                "instances": [
+                  {
+                    "thumbnailId": "524542d1-c771-431b-9112-3e75ec002a1c",
+                    "adjustedStart": "0:00:00.2",
+                    "adjustedEnd": "0:00:00.24",
+                    "start": "0:00:00.2",
+                    "end": "0:00:00.24"
+                  }
+                ]
+              },
+              {
+                "id": 2,
+                "instances": [
+                  {
+                    "thumbnailId": "9787802f-a470-4f23-a118-77400e210e7f",
+                    "adjustedStart": "0:00:00.28",
+                    "adjustedEnd": "0:00:00.32",
+                    "start": "0:00:00.28",
+                    "end": "0:00:00.32"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:00",
+                "adjustedEnd": "0:00:05.2",
+                "start": "0:00:00",
+                "end": "0:00:05.2"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "keyFrames": [
+              {
+                "id": 3,
+                "instances": [
+                  {
+                    "thumbnailId": "5cd8f5ef-e320-4b71-a0ba-12fe0cc9c457",
+                    "adjustedStart": "0:00:05.28",
+                    "adjustedEnd": "0:00:05.32",
+                    "start": "0:00:05.28",
+                    "end": "0:00:05.32"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:05.2",
+                "adjustedEnd": "0:00:09.52",
+                "start": "0:00:05.2",
+                "end": "0:00:09.52"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "keyFrames": [
+              {
+                "id": 4,
+                "instances": [
+                  {
+                    "thumbnailId": "42b62980-4096-4b5c-aed2-9daf03f699c4",
+                    "adjustedStart": "0:00:09.6",
+                    "adjustedEnd": "0:00:09.64",
+                    "start": "0:00:09.6",
+                    "end": "0:00:09.64"
+                  }
+                ]
+              },
+              {
+                "id": 5,
+                "instances": [
+                  {
+                    "thumbnailId": "705522f5-d4a9-4afe-8d3a-b1194b6fd9a6",
+                    "adjustedStart": "0:00:09.88",
+                    "adjustedEnd": "0:00:09.92",
+                    "start": "0:00:09.88",
+                    "end": "0:00:09.92"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:09.52",
+                "adjustedEnd": "0:00:13.32",
+                "start": "0:00:09.52",
+                "end": "0:00:13.32"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "keyFrames": [
+              {
+                "id": 6,
+                "instances": [
+                  {
+                    "thumbnailId": "1a481bcc-4c5a-4840-ad6d-677bec64f0a4",
+                    "adjustedStart": "0:00:13.4",
+                    "adjustedEnd": "0:00:13.44",
+                    "start": "0:00:13.4",
+                    "end": "0:00:13.44"
+                  }
+                ]
+              },
+              {
+                "id": 7,
+                "instances": [
+                  {
+                    "thumbnailId": "4ac57117-fb16-444f-8e0b-7ca6a66cf770",
+                    "adjustedStart": "0:00:20.36",
+                    "adjustedEnd": "0:00:20.4",
+                    "start": "0:00:20.36",
+                    "end": "0:00:20.4"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:13.32",
+                "adjustedEnd": "0:00:21.44",
+                "start": "0:00:13.32",
+                "end": "0:00:21.44"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "keyFrames": [
+              {
+                "id": 8,
+                "instances": [
+                  {
+                    "thumbnailId": "1ac1fb11-8dce-4e63-a53d-131fe6fb7a94",
+                    "adjustedStart": "0:00:21.72",
+                    "adjustedEnd": "0:00:21.76",
+                    "start": "0:00:21.72",
+                    "end": "0:00:21.76"
+                  }
+                ]
+              },
+              {
+                "id": 9,
+                "instances": [
+                  {
+                    "thumbnailId": "ba6af971-6203-4cea-af3e-b8feef3abdb9",
+                    "adjustedStart": "0:00:22.24",
+                    "adjustedEnd": "0:00:22.28",
+                    "start": "0:00:22.24",
+                    "end": "0:00:22.28"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:21.44",
+                "adjustedEnd": "0:00:25.4",
+                "start": "0:00:21.44",
+                "end": "0:00:25.4"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "keyFrames": [
+              {
+                "id": 10,
+                "instances": [
+                  {
+                    "thumbnailId": "ff7ffe32-a2ea-47b5-9c64-c0f421ff7159",
+                    "adjustedStart": "0:00:25.72",
+                    "adjustedEnd": "0:00:25.76",
+                    "start": "0:00:25.72",
+                    "end": "0:00:25.76"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:25.4",
+                "adjustedEnd": "0:00:26.92",
+                "start": "0:00:25.4",
+                "end": "0:00:26.92"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "keyFrames": [
+              {
+                "id": 11,
+                "instances": [
+                  {
+                    "thumbnailId": "062bf1f1-aa0d-40c7-9292-d98c4ef4e17d",
+                    "adjustedStart": "0:00:27",
+                    "adjustedEnd": "0:00:27.04",
+                    "start": "0:00:27",
+                    "end": "0:00:27.04"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:26.92",
+                "adjustedEnd": "0:00:31.84",
+                "start": "0:00:26.92",
+                "end": "0:00:31.84"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "keyFrames": [
+              {
+                "id": 12,
+                "instances": [
+                  {
+                    "thumbnailId": "afc27de1-86e2-4dc7-8ef2-2a100c7609ca",
+                    "adjustedStart": "0:00:32.16",
+                    "adjustedEnd": "0:00:32.2",
+                    "start": "0:00:32.16",
+                    "end": "0:00:32.2"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:31.84",
+                "adjustedEnd": "0:00:37.92",
+                "start": "0:00:31.84",
+                "end": "0:00:37.92"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "keyFrames": [
+              {
+                "id": 13,
+                "instances": [
+                  {
+                    "thumbnailId": "f02a1273-6b9d-42ee-bf20-7f90f491fbf7",
+                    "adjustedStart": "0:00:38.24",
+                    "adjustedEnd": "0:00:38.28",
+                    "start": "0:00:38.24",
+                    "end": "0:00:38.28"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:37.92",
+                "adjustedEnd": "0:00:41.88",
+                "start": "0:00:37.92",
+                "end": "0:00:41.88"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "keyFrames": [
+              {
+                "id": 14,
+                "instances": [
+                  {
+                    "thumbnailId": "617534e0-9e72-4669-8fc7-d7a9b95e1511",
+                    "adjustedStart": "0:00:42.48",
+                    "adjustedEnd": "0:00:42.52",
+                    "start": "0:00:42.48",
+                    "end": "0:00:42.52"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:41.88",
+                "adjustedEnd": "0:00:43.68",
+                "start": "0:00:41.88",
+                "end": "0:00:43.68"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "keyFrames": [
+              {
+                "id": 15,
+                "instances": [
+                  {
+                    "thumbnailId": "46ec5c9c-32e5-472e-b422-04665d8317dd",
+                    "adjustedStart": "0:00:43.76",
+                    "adjustedEnd": "0:00:43.8",
+                    "start": "0:00:43.76",
+                    "end": "0:00:43.8"
+                  }
+                ]
+              },
+              {
+                "id": 16,
+                "instances": [
+                  {
+                    "thumbnailId": "523d56a9-d80e-40cd-9d71-21eca4e92f17",
+                    "adjustedStart": "0:00:52.08",
+                    "adjustedEnd": "0:00:52.12",
+                    "start": "0:00:52.08",
+                    "end": "0:00:52.12"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:00:43.68",
+                "adjustedEnd": "0:01:02.56",
+                "start": "0:00:43.68",
+                "end": "0:01:02.56"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "keyFrames": [
+              {
+                "id": 17,
+                "instances": [
+                  {
+                    "thumbnailId": "f1227bae-6b50-45ea-97d4-4315381ce176",
+                    "adjustedStart": "0:01:02.88",
+                    "adjustedEnd": "0:01:02.92",
+                    "start": "0:01:02.88",
+                    "end": "0:01:02.92"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:02.56",
+                "adjustedEnd": "0:01:04.36",
+                "start": "0:01:02.56",
+                "end": "0:01:04.36"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "keyFrames": [
+              {
+                "id": 18,
+                "instances": [
+                  {
+                    "thumbnailId": "2385b794-0953-4c06-849e-de90655d413e",
+                    "adjustedStart": "0:01:04.4",
+                    "adjustedEnd": "0:01:04.44",
+                    "start": "0:01:04.4",
+                    "end": "0:01:04.44"
+                  }
+                ]
+              },
+              {
+                "id": 19,
+                "instances": [
+                  {
+                    "thumbnailId": "a0b565c8-a97d-4af8-b5fe-bb38e2caec9f",
+                    "adjustedStart": "0:01:04.56",
+                    "adjustedEnd": "0:01:04.6",
+                    "start": "0:01:04.56",
+                    "end": "0:01:04.6"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:04.36",
+                "adjustedEnd": "0:01:07.36",
+                "start": "0:01:04.36",
+                "end": "0:01:07.36"
+              }
+            ]
+          },
+          {
+            "id": 14,
+            "keyFrames": [
+              {
+                "id": 20,
+                "instances": [
+                  {
+                    "thumbnailId": "044e1b42-0eaa-42e6-b251-365595b7a7d3",
+                    "adjustedStart": "0:01:07.68",
+                    "adjustedEnd": "0:01:07.72",
+                    "start": "0:01:07.68",
+                    "end": "0:01:07.72"
+                  }
+                ]
+              },
+              {
+                "id": 21,
+                "instances": [
+                  {
+                    "thumbnailId": "465df11a-3aba-472c-bb21-e9086319198b",
+                    "adjustedStart": "0:01:08.24",
+                    "adjustedEnd": "0:01:08.28",
+                    "start": "0:01:08.24",
+                    "end": "0:01:08.28"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:07.36",
+                "adjustedEnd": "0:01:13",
+                "start": "0:01:07.36",
+                "end": "0:01:13"
+              }
+            ]
+          },
+          {
+            "id": 15,
+            "keyFrames": [
+              {
+                "id": 22,
+                "instances": [
+                  {
+                    "thumbnailId": "8c3c837b-e1b7-457d-983b-fd36d1bdf650",
+                    "adjustedStart": "0:01:13.04",
+                    "adjustedEnd": "0:01:13.08",
+                    "start": "0:01:13.04",
+                    "end": "0:01:13.08"
+                  }
+                ]
+              },
+              {
+                "id": 23,
+                "instances": [
+                  {
+                    "thumbnailId": "f57421a6-694b-4efe-9b94-87c639a6c0e0",
+                    "adjustedStart": "0:01:13.84",
+                    "adjustedEnd": "0:01:13.88",
+                    "start": "0:01:13.84",
+                    "end": "0:01:13.88"
+                  }
+                ]
+              },
+              {
+                "id": 24,
+                "instances": [
+                  {
+                    "thumbnailId": "89fe6cd1-72b2-4b98-982b-0d579f962e6b",
+                    "adjustedStart": "0:01:14.28",
+                    "adjustedEnd": "0:01:14.32",
+                    "start": "0:01:14.28",
+                    "end": "0:01:14.32"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:13",
+                "adjustedEnd": "0:01:14.48",
+                "start": "0:01:13",
+                "end": "0:01:14.48"
+              }
+            ]
+          },
+          {
+            "id": 16,
+            "keyFrames": [
+              {
+                "id": 25,
+                "instances": [
+                  {
+                    "thumbnailId": "24e4766d-6363-4766-bdd1-9b84505efb59",
+                    "adjustedStart": "0:01:14.68",
+                    "adjustedEnd": "0:01:14.72",
+                    "start": "0:01:14.68",
+                    "end": "0:01:14.72"
+                  }
+                ]
+              },
+              {
+                "id": 26,
+                "instances": [
+                  {
+                    "thumbnailId": "b4eeed8b-20a6-43e2-90d4-835f182f4c11",
+                    "adjustedStart": "0:01:14.96",
+                    "adjustedEnd": "0:01:15",
+                    "start": "0:01:14.96",
+                    "end": "0:01:15"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:14.48",
+                "adjustedEnd": "0:01:25.12",
+                "start": "0:01:14.48",
+                "end": "0:01:25.12"
+              }
+            ]
+          },
+          {
+            "id": 17,
+            "keyFrames": [
+              {
+                "id": 27,
+                "instances": [
+                  {
+                    "thumbnailId": "6605552d-8582-4942-8a73-92bef804e686",
+                    "adjustedStart": "0:01:25.44",
+                    "adjustedEnd": "0:01:25.48",
+                    "start": "0:01:25.44",
+                    "end": "0:01:25.48"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:25.12",
+                "adjustedEnd": "0:01:27.88",
+                "start": "0:01:25.12",
+                "end": "0:01:27.88"
+              }
+            ]
+          },
+          {
+            "id": 18,
+            "keyFrames": [
+              {
+                "id": 28,
+                "instances": [
+                  {
+                    "thumbnailId": "74be0eec-e68a-4e67-ac89-026f8c5366ba",
+                    "adjustedStart": "0:01:27.92",
+                    "adjustedEnd": "0:01:27.96",
+                    "start": "0:01:27.92",
+                    "end": "0:01:27.96"
+                  }
+                ]
+              },
+              {
+                "id": 29,
+                "instances": [
+                  {
+                    "thumbnailId": "99c73ba6-86e6-4f03-8e00-234b33b77cbe",
+                    "adjustedStart": "0:01:31.68",
+                    "adjustedEnd": "0:01:31.72",
+                    "start": "0:01:31.68",
+                    "end": "0:01:31.72"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:27.88",
+                "adjustedEnd": "0:01:39",
+                "start": "0:01:27.88",
+                "end": "0:01:39"
+              }
+            ]
+          },
+          {
+            "id": 19,
+            "keyFrames": [
+              {
+                "id": 30,
+                "instances": [
+                  {
+                    "thumbnailId": "9d012fda-a72c-446c-8546-c14f68c0c040",
+                    "adjustedStart": "0:01:39.32",
+                    "adjustedEnd": "0:01:39.36",
+                    "start": "0:01:39.32",
+                    "end": "0:01:39.36"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:39",
+                "adjustedEnd": "0:01:41.08",
+                "start": "0:01:39",
+                "end": "0:01:41.08"
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "keyFrames": [
+              {
+                "id": 31,
+                "instances": [
+                  {
+                    "thumbnailId": "a8bb0652-8d4d-4811-b441-117178df6328",
+                    "adjustedStart": "0:01:41.16",
+                    "adjustedEnd": "0:01:41.2",
+                    "start": "0:01:41.16",
+                    "end": "0:01:41.2"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:41.08",
+                "adjustedEnd": "0:01:43.2",
+                "start": "0:01:41.08",
+                "end": "0:01:43.2"
+              }
+            ]
+          },
+          {
+            "id": 21,
+            "keyFrames": [
+              {
+                "id": 32,
+                "instances": [
+                  {
+                    "thumbnailId": "46d6e469-0ae9-4d99-8b39-78daea533e6f",
+                    "adjustedStart": "0:01:43.28",
+                    "adjustedEnd": "0:01:43.32",
+                    "start": "0:01:43.28",
+                    "end": "0:01:43.32"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:43.2",
+                "adjustedEnd": "0:01:50.32",
+                "start": "0:01:43.2",
+                "end": "0:01:50.32"
+              }
+            ]
+          },
+          {
+            "id": 22,
+            "keyFrames": [
+              {
+                "id": 33,
+                "instances": [
+                  {
+                    "thumbnailId": "b754e0ae-b602-418e-a5d7-d86ebb6f624a",
+                    "adjustedStart": "0:01:50.36",
+                    "adjustedEnd": "0:01:50.4",
+                    "start": "0:01:50.36",
+                    "end": "0:01:50.4"
+                  }
+                ]
+              },
+              {
+                "id": 34,
+                "instances": [
+                  {
+                    "thumbnailId": "b12f6643-6461-49fd-bba0-93e5a1faec47",
+                    "adjustedStart": "0:01:58.96",
+                    "adjustedEnd": "0:01:59",
+                    "start": "0:01:58.96",
+                    "end": "0:01:59"
+                  }
+                ]
+              },
+              {
+                "id": 35,
+                "instances": [
+                  {
+                    "thumbnailId": "e7546ead-cc86-4cf0-8650-ef1d9c0e6ae5",
+                    "adjustedStart": "0:01:59.96",
+                    "adjustedEnd": "0:02:00",
+                    "start": "0:01:59.96",
+                    "end": "0:02:00"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:01:50.32",
+                "adjustedEnd": "0:02:01.44",
+                "start": "0:01:50.32",
+                "end": "0:02:01.44"
+              }
+            ]
+          },
+          {
+            "id": 23,
+            "keyFrames": [
+              {
+                "id": 36,
+                "instances": [
+                  {
+                    "thumbnailId": "5ae73b66-ee69-4f27-ba84-cdfbbd56cc14",
+                    "adjustedStart": "0:02:01.48",
+                    "adjustedEnd": "0:02:01.52",
+                    "start": "0:02:01.48",
+                    "end": "0:02:01.52"
+                  }
+                ]
+              },
+              {
+                "id": 37,
+                "instances": [
+                  {
+                    "thumbnailId": "ed5fcc22-b863-466d-adce-d785be410210",
+                    "adjustedStart": "0:02:01.96",
+                    "adjustedEnd": "0:02:02",
+                    "start": "0:02:01.96",
+                    "end": "0:02:02"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:01.44",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:02:01.44",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 24,
+            "keyFrames": [
+              {
+                "id": 38,
+                "instances": [
+                  {
+                    "thumbnailId": "e811c36a-6681-434c-8429-2804c51199c5",
+                    "adjustedStart": "0:02:06",
+                    "adjustedEnd": "0:02:06.04",
+                    "start": "0:02:06",
+                    "end": "0:02:06.04"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:05.68",
+                "adjustedEnd": "0:02:07.52",
+                "start": "0:02:05.68",
+                "end": "0:02:07.52"
+              }
+            ]
+          },
+          {
+            "id": 25,
+            "keyFrames": [
+              {
+                "id": 39,
+                "instances": [
+                  {
+                    "thumbnailId": "46cdcb1b-4e96-43d5-8713-440e6eef9b1a",
+                    "adjustedStart": "0:02:07.6",
+                    "adjustedEnd": "0:02:07.64",
+                    "start": "0:02:07.6",
+                    "end": "0:02:07.64"
+                  }
+                ]
+              },
+              {
+                "id": 40,
+                "instances": [
+                  {
+                    "thumbnailId": "5f1c5a47-4a2c-4b5d-accb-c0d5094f3353",
+                    "adjustedStart": "0:02:07.84",
+                    "adjustedEnd": "0:02:07.88",
+                    "start": "0:02:07.84",
+                    "end": "0:02:07.88"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:07.52",
+                "adjustedEnd": "0:02:12.4",
+                "start": "0:02:07.52",
+                "end": "0:02:12.4"
+              }
+            ]
+          },
+          {
+            "id": 26,
+            "keyFrames": [
+              {
+                "id": 41,
+                "instances": [
+                  {
+                    "thumbnailId": "fa4fb79f-58e8-4156-9a14-20f8f4b2fa5a",
+                    "adjustedStart": "0:02:12.72",
+                    "adjustedEnd": "0:02:12.76",
+                    "start": "0:02:12.72",
+                    "end": "0:02:12.76"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:12.4",
+                "adjustedEnd": "0:02:16.92",
+                "start": "0:02:12.4",
+                "end": "0:02:16.92"
+              }
+            ]
+          },
+          {
+            "id": 27,
+            "keyFrames": [
+              {
+                "id": 42,
+                "instances": [
+                  {
+                    "thumbnailId": "fdee64e8-e210-4082-9918-f1bdcf768bd4",
+                    "adjustedStart": "0:02:16.96",
+                    "adjustedEnd": "0:02:17",
+                    "start": "0:02:16.96",
+                    "end": "0:02:17"
+                  }
+                ]
+              },
+              {
+                "id": 43,
+                "instances": [
+                  {
+                    "thumbnailId": "3436a1a5-531a-4c64-b266-bc921eb1ca9d",
+                    "adjustedStart": "0:02:18.44",
+                    "adjustedEnd": "0:02:18.48",
+                    "start": "0:02:18.44",
+                    "end": "0:02:18.48"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:16.92",
+                "adjustedEnd": "0:02:20.56",
+                "start": "0:02:16.92",
+                "end": "0:02:20.56"
+              }
+            ]
+          },
+          {
+            "id": 28,
+            "keyFrames": [
+              {
+                "id": 44,
+                "instances": [
+                  {
+                    "thumbnailId": "00675e3d-6dc7-43f5-815d-8a72fa74877d",
+                    "adjustedStart": "0:02:20.84",
+                    "adjustedEnd": "0:02:20.88",
+                    "start": "0:02:20.84",
+                    "end": "0:02:20.88"
+                  }
+                ]
+              },
+              {
+                "id": 45,
+                "instances": [
+                  {
+                    "thumbnailId": "556f0e3b-3148-4b63-b614-52620602ea1d",
+                    "adjustedStart": "0:02:21.6",
+                    "adjustedEnd": "0:02:21.64",
+                    "start": "0:02:21.6",
+                    "end": "0:02:21.64"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:20.56",
+                "adjustedEnd": "0:02:22.56",
+                "start": "0:02:20.56",
+                "end": "0:02:22.56"
+              }
+            ]
+          },
+          {
+            "id": 29,
+            "keyFrames": [
+              {
+                "id": 46,
+                "instances": [
+                  {
+                    "thumbnailId": "e8b4b129-3cb0-495b-86a9-be0b0fe4dd1c",
+                    "adjustedStart": "0:02:22.64",
+                    "adjustedEnd": "0:02:22.68",
+                    "start": "0:02:22.64",
+                    "end": "0:02:22.68"
+                  }
+                ]
+              },
+              {
+                "id": 47,
+                "instances": [
+                  {
+                    "thumbnailId": "6c745267-044b-4ba8-8012-f59381243fda",
+                    "adjustedStart": "0:02:26.92",
+                    "adjustedEnd": "0:02:26.96",
+                    "start": "0:02:26.92",
+                    "end": "0:02:26.96"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:22.56",
+                "adjustedEnd": "0:02:31.4",
+                "start": "0:02:22.56",
+                "end": "0:02:31.4"
+              }
+            ]
+          },
+          {
+            "id": 30,
+            "keyFrames": [
+              {
+                "id": 48,
+                "instances": [
+                  {
+                    "thumbnailId": "38a77a32-ace7-4e76-aa58-1dadf99565c8",
+                    "adjustedStart": "0:02:31.72",
+                    "adjustedEnd": "0:02:31.76",
+                    "start": "0:02:31.72",
+                    "end": "0:02:31.76"
+                  }
+                ]
+              },
+              {
+                "id": 49,
+                "instances": [
+                  {
+                    "thumbnailId": "7705c694-8d74-41b0-9e66-705d2f173d63",
+                    "adjustedStart": "0:02:38.64",
+                    "adjustedEnd": "0:02:38.68",
+                    "start": "0:02:38.64",
+                    "end": "0:02:38.68"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:31.4",
+                "adjustedEnd": "0:02:39.72",
+                "start": "0:02:31.4",
+                "end": "0:02:39.72"
+              }
+            ]
+          },
+          {
+            "id": 31,
+            "keyFrames": [
+              {
+                "id": 50,
+                "instances": [
+                  {
+                    "thumbnailId": "87472bff-25c2-494d-be68-67be9240de68",
+                    "adjustedStart": "0:02:40.04",
+                    "adjustedEnd": "0:02:40.08",
+                    "start": "0:02:40.04",
+                    "end": "0:02:40.08"
+                  }
+                ]
+              },
+              {
+                "id": 51,
+                "instances": [
+                  {
+                    "thumbnailId": "7f5522a1-8102-4a18-9430-9a86f8612af3",
+                    "adjustedStart": "0:02:41.92",
+                    "adjustedEnd": "0:02:41.96",
+                    "start": "0:02:41.92",
+                    "end": "0:02:41.96"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:39.72",
+                "adjustedEnd": "0:02:46.84",
+                "start": "0:02:39.72",
+                "end": "0:02:46.84"
+              }
+            ]
+          },
+          {
+            "id": 32,
+            "keyFrames": [
+              {
+                "id": 52,
+                "instances": [
+                  {
+                    "thumbnailId": "e1b1f316-ab8f-41f6-b9c1-535057747df7",
+                    "adjustedStart": "0:02:47.12",
+                    "adjustedEnd": "0:02:47.16",
+                    "start": "0:02:47.12",
+                    "end": "0:02:47.16"
+                  }
+                ]
+              },
+              {
+                "id": 53,
+                "instances": [
+                  {
+                    "thumbnailId": "3b03b06c-2bcd-44b7-99c2-f2bf39232c3e",
+                    "adjustedStart": "0:02:48.8",
+                    "adjustedEnd": "0:02:48.84",
+                    "start": "0:02:48.8",
+                    "end": "0:02:48.84"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:02:46.84",
+                "adjustedEnd": "0:03:01.2",
+                "start": "0:02:46.84",
+                "end": "0:03:01.2"
+              }
+            ]
+          },
+          {
+            "id": 33,
+            "keyFrames": [
+              {
+                "id": 54,
+                "instances": [
+                  {
+                    "thumbnailId": "1b4be642-b7e7-41bc-99a8-ec0198ca4d1f",
+                    "adjustedStart": "0:03:01.48",
+                    "adjustedEnd": "0:03:01.52",
+                    "start": "0:03:01.48",
+                    "end": "0:03:01.52"
+                  }
+                ]
+              },
+              {
+                "id": 55,
+                "instances": [
+                  {
+                    "thumbnailId": "0686217c-e873-449b-bc33-96c8fb08ea6b",
+                    "adjustedStart": "0:03:01.6",
+                    "adjustedEnd": "0:03:01.64",
+                    "start": "0:03:01.6",
+                    "end": "0:03:01.64"
+                  }
+                ]
+              }
+            ],
+            "instances": [
+              {
+                "adjustedStart": "0:03:01.2",
+                "adjustedEnd": "0:03:01.64",
+                "start": "0:03:01.2",
+                "end": "0:03:01.64"
+              }
+            ]
+          }
+        ],
+        "namedLocations": [
+          {
+            "id": 1,
+            "name": "Pharynx",
+            "referenceId": "Pharynx",
+            "referenceUrl": "https://en.wikipedia.org/wiki/Pharynx",
+            "description": "The pharynx (plural: pharynges) is an organ found in vertebrates and invertebrates, though the structure is not universally the same across the species. In humans the pharynx is part of the digestive system and also of the conducting zone of the respiratory system.",
+            "tags": [],
+            "confidence": 0.4,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Ocr",
+                "adjustedStart": "0:01:00",
+                "adjustedEnd": "0:01:02.04",
+                "start": "0:01:00",
+                "end": "0:01:02.04"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "bathroom",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 0.99,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:01:58.64",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:01:58.64",
+                "end": "0:02:05.68"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "name": "kitchen",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 1,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:02:20.88",
+                "adjustedEnd": "0:02:24.12",
+                "start": "0:02:20.88",
+                "end": "0:02:24.12"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "name": "street",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 0.79,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:02:39.96",
+                "adjustedEnd": "0:02:41.44",
+                "start": "0:02:39.96",
+                "end": "0:02:41.44"
+              }
+            ]
+          }
+        ],
+        "namedPeople": [
+          {
+            "id": 1,
+            "name": "Matias",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 0.87,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:02:08.04",
+                "adjustedEnd": "0:02:08.88",
+                "start": "0:02:08.04",
+                "end": "0:02:08.88"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Mati",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 0.99,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:02:41.92",
+                "adjustedEnd": "0:02:43.4",
+                "start": "0:02:41.92",
+                "end": "0:02:43.4"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "name": "Steven Cueva Juegos",
+            "referenceId": null,
+            "referenceUrl": null,
+            "description": null,
+            "tags": [],
+            "confidence": 0.93,
+            "isCustom": false,
+            "instances": [
+              {
+                "instanceSource": "Transcript",
+                "adjustedStart": "0:02:56.16",
+                "adjustedEnd": "0:02:59.68",
+                "start": "0:02:56.16",
+                "end": "0:02:59.68"
+              }
+            ]
+          }
+        ],
+        "audioEffects": [
+          {
+            "id": 0,
+            "type": "Silence",
+            "instances": [
+              {
+                "confidence": 0.8861,
+                "adjustedStart": "0:00:09.32",
+                "adjustedEnd": "0:00:12.32",
+                "start": "0:00:09.32",
+                "end": "0:00:12.32"
+              },
+              {
+                "confidence": 0.7972,
+                "adjustedStart": "0:00:43.44",
+                "adjustedEnd": "0:00:44.94",
+                "start": "0:00:43.44",
+                "end": "0:00:44.94"
+              },
+              {
+                "confidence": 0.8467,
+                "adjustedStart": "0:01:44.02",
+                "adjustedEnd": "0:01:45.02",
+                "start": "0:01:44.02",
+                "end": "0:01:45.02"
+              },
+              {
+                "confidence": 0.8972,
+                "adjustedStart": "0:01:56.52",
+                "adjustedEnd": "0:01:58.02",
+                "start": "0:01:56.52",
+                "end": "0:01:58.02"
+              },
+              {
+                "confidence": 0.8889,
+                "adjustedStart": "0:02:05.68",
+                "adjustedEnd": "0:02:07.18",
+                "start": "0:02:05.68",
+                "end": "0:02:07.18"
+              },
+              {
+                "confidence": 0.8682,
+                "adjustedStart": "0:02:19.56",
+                "adjustedEnd": "0:02:21.06",
+                "start": "0:02:19.56",
+                "end": "0:02:21.06"
+              },
+              {
+                "confidence": 0.8857,
+                "adjustedStart": "0:02:38.2",
+                "adjustedEnd": "0:02:39.7",
+                "start": "0:02:38.2",
+                "end": "0:02:39.7"
+              },
+              {
+                "confidence": 0.8286,
+                "adjustedStart": "0:02:46.44",
+                "adjustedEnd": "0:02:47.94",
+                "start": "0:02:46.44",
+                "end": "0:02:47.94"
+              },
+              {
+                "confidence": 0.9106,
+                "adjustedStart": "0:02:49.36",
+                "adjustedEnd": "0:02:50.86",
+                "start": "0:02:49.36",
+                "end": "0:02:50.86"
+              },
+              {
+                "confidence": 0.9101,
+                "adjustedStart": "0:02:55.4",
+                "adjustedEnd": "0:02:56.9",
+                "start": "0:02:55.4",
+                "end": "0:02:56.9"
+              },
+              {
+                "confidence": 0.7987,
+                "adjustedStart": "0:03:00.18",
+                "adjustedEnd": "0:03:01.18",
+                "start": "0:03:00.18",
+                "end": "0:03:01.18"
+              }
+            ]
+          }
+        ],
+        "detectedObjects": [
+          {
+            "id": 1,
+            "type": "Chair",
+            "thumbnailId": "170cef23-c2c2-4465-ae7b-7e92b70b8ad3",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.608,
+                "adjustedStart": "0:00:13.44",
+                "adjustedEnd": "0:00:21.72",
+                "start": "0:00:13.44",
+                "end": "0:00:21.72"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "type": "Chair",
+            "thumbnailId": "b47f95cb-4530-4e9c-a0ae-ab7a04e14c01",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.434,
+                "adjustedStart": "0:00:13.52",
+                "adjustedEnd": "0:00:21.88",
+                "start": "0:00:13.52",
+                "end": "0:00:21.88"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "type": "Chair",
+            "thumbnailId": "642967c6-1603-43e6-b17c-be559b9add5f",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.756,
+                "adjustedStart": "0:00:13.52",
+                "adjustedEnd": "0:00:21.6",
+                "start": "0:00:13.52",
+                "end": "0:00:21.6"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "type": "Chair",
+            "thumbnailId": "481c1d5a-c971-4989-bdbf-74d39ac94f26",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.568,
+                "adjustedStart": "0:00:13.72",
+                "adjustedEnd": "0:00:21.88",
+                "start": "0:00:13.72",
+                "end": "0:00:21.88"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "type": "Chair",
+            "thumbnailId": "43a6e6d3-1699-413b-b052-67aa36944c43",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.649,
+                "adjustedStart": "0:00:13.72",
+                "adjustedEnd": "0:00:21.6",
+                "start": "0:00:13.72",
+                "end": "0:00:21.6"
+              }
+            ]
+          },
+          {
+            "id": 6,
+            "type": "Chair",
+            "thumbnailId": "f2ae520d-575e-4ad2-a350-78276d73a8e3",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.413,
+                "adjustedStart": "0:00:13.72",
+                "adjustedEnd": "0:00:21.72",
+                "start": "0:00:13.72",
+                "end": "0:00:21.72"
+              }
+            ]
+          },
+          {
+            "id": 7,
+            "type": "Chair",
+            "thumbnailId": "13e5b892-aa7f-48ec-970a-fd727efeae0e",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.537,
+                "adjustedStart": "0:00:13.72",
+                "adjustedEnd": "0:00:21.88",
+                "start": "0:00:13.72",
+                "end": "0:00:21.88"
+              }
+            ]
+          },
+          {
+            "id": 8,
+            "type": "Chair",
+            "thumbnailId": "7d524768-7cae-4c00-8821-67cce1b2e24b",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.881,
+                "adjustedStart": "0:02:07.6",
+                "adjustedEnd": "0:02:12.4",
+                "start": "0:02:07.6",
+                "end": "0:02:12.4"
+              },
+              {
+                "confidence": 0.709,
+                "adjustedStart": "0:02:39.72",
+                "adjustedEnd": "0:02:41.72",
+                "start": "0:02:39.72",
+                "end": "0:02:41.72"
+              }
+            ]
+          },
+          {
+            "id": 9,
+            "type": "Couch",
+            "thumbnailId": "0e393339-7024-4783-848f-1f2113e818d9",
+            "displayName": "couch",
+            "wikiDataId": "Q131514",
+            "instances": [
+              {
+                "confidence": 0.584,
+                "adjustedStart": "0:02:07.76",
+                "adjustedEnd": "0:02:09.2",
+                "start": "0:02:07.76",
+                "end": "0:02:09.2"
+              },
+              {
+                "confidence": 0.627,
+                "adjustedStart": "0:02:39.72",
+                "adjustedEnd": "0:02:40.76",
+                "start": "0:02:39.72",
+                "end": "0:02:40.76"
+              }
+            ]
+          },
+          {
+            "id": 10,
+            "type": "Bowl",
+            "thumbnailId": "4ed462e9-1921-4804-81ea-365653e51be5",
+            "displayName": "bowl",
+            "wikiDataId": "Q153988",
+            "instances": [
+              {
+                "confidence": 0.628,
+                "adjustedStart": "0:02:32.56",
+                "adjustedEnd": "0:02:38.2",
+                "start": "0:02:32.56",
+                "end": "0:02:38.2"
+              }
+            ]
+          },
+          {
+            "id": 11,
+            "type": "Chair",
+            "thumbnailId": "6bbfd3ca-7aef-48ac-b3c1-0507d62b6a1a",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.62,
+                "adjustedStart": "0:02:38.76",
+                "adjustedEnd": "0:02:39.72",
+                "start": "0:02:38.76",
+                "end": "0:02:39.72"
+              }
+            ]
+          },
+          {
+            "id": 12,
+            "type": "Chair",
+            "thumbnailId": "f3180df0-e52f-4e16-b9c0-0d94697d8e49",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.535,
+                "adjustedStart": "0:02:38.76",
+                "adjustedEnd": "0:02:39.72",
+                "start": "0:02:38.76",
+                "end": "0:02:39.72"
+              }
+            ]
+          },
+          {
+            "id": 13,
+            "type": "Chair",
+            "thumbnailId": "1825de1f-6dc1-439f-9560-aba65474fafb",
+            "displayName": "chair",
+            "wikiDataId": "Q15026",
+            "instances": [
+              {
+                "confidence": 0.48,
+                "adjustedStart": "0:02:38.76",
+                "adjustedEnd": "0:02:39.72",
+                "start": "0:02:38.76",
+                "end": "0:02:39.72"
+              }
+            ]
+          }
+        ],
+        "sentiments": [
+          {
+            "id": 1,
+            "averageScore": 0.5,
+            "sentimentType": "Neutral",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00",
+                "adjustedEnd": "0:01:23.52",
+                "start": "0:00:00",
+                "end": "0:01:23.52"
+              },
+              {
+                "adjustedStart": "0:01:25.88",
+                "adjustedEnd": "0:03:01.6399999",
+                "start": "0:01:25.88",
+                "end": "0:03:01.6399999"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "averageScore": 0.9475,
+            "sentimentType": "Positive",
+            "instances": [
+              {
+                "adjustedStart": "0:01:23.52",
+                "adjustedEnd": "0:01:25.88",
+                "start": "0:01:23.52",
+                "end": "0:01:25.88"
+              }
+            ]
+          }
+        ],
+        "emotions": [
+          {
+            "id": 1,
+            "type": "Joy",
+            "instances": [
+              {
+                "confidence": 0.6501,
+                "adjustedStart": "0:01:23.52",
+                "adjustedEnd": "0:01:25.88",
+                "start": "0:01:23.52",
+                "end": "0:01:25.88"
+              }
+            ]
+          }
+        ],
+        "blocks": [
+          {
+            "id": 0,
+            "instances": [
+              {
+                "adjustedStart": "0:00:00",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:00",
+                "end": "0:00:32.44"
+              }
+            ]
+          },
+          {
+            "id": 1,
+            "instances": [
+              {
+                "adjustedStart": "0:00:32.44",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:00:32.44",
+                "end": "0:01:13.6"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "instances": [
+              {
+                "adjustedStart": "0:01:13.6",
+                "adjustedEnd": "0:01:50.28",
+                "start": "0:01:13.6",
+                "end": "0:01:50.28"
+              }
+            ]
+          },
+          {
+            "id": 3,
+            "instances": [
+              {
+                "adjustedStart": "0:01:50.28",
+                "adjustedEnd": "0:02:20.76",
+                "start": "0:01:50.28",
+                "end": "0:02:20.76"
+              }
+            ]
+          },
+          {
+            "id": 4,
+            "instances": [
+              {
+                "adjustedStart": "0:02:20.76",
+                "adjustedEnd": "0:02:55.4",
+                "start": "0:02:20.76",
+                "end": "0:02:55.4"
+              }
+            ]
+          },
+          {
+            "id": 5,
+            "instances": [
+              {
+                "adjustedStart": "0:02:55.4",
+                "adjustedEnd": "0:03:01.6399999",
+                "start": "0:02:55.4",
+                "end": "0:03:01.6399999"
+              }
+            ]
+          }
+        ],
+        "speakers": [
+          {
+            "id": 1,
+            "name": "Speaker #1",
+            "instances": [
+              {
+                "adjustedStart": "0:00:00.48",
+                "adjustedEnd": "0:00:04.28",
+                "start": "0:00:00.48",
+                "end": "0:00:04.28"
+              },
+              {
+                "adjustedStart": "0:00:05.6",
+                "adjustedEnd": "0:00:09.32",
+                "start": "0:00:05.6",
+                "end": "0:00:09.32"
+              },
+              {
+                "adjustedStart": "0:00:13.76",
+                "adjustedEnd": "0:00:16.28",
+                "start": "0:00:13.76",
+                "end": "0:00:16.28"
+              },
+              {
+                "adjustedStart": "0:00:16.44",
+                "adjustedEnd": "0:00:19.28",
+                "start": "0:00:16.44",
+                "end": "0:00:19.28"
+              },
+              {
+                "adjustedStart": "0:00:19.48",
+                "adjustedEnd": "0:00:27.32",
+                "start": "0:00:19.48",
+                "end": "0:00:27.32"
+              },
+              {
+                "adjustedStart": "0:00:27.52",
+                "adjustedEnd": "0:00:29.64",
+                "start": "0:00:27.52",
+                "end": "0:00:29.64"
+              },
+              {
+                "adjustedStart": "0:00:29.8",
+                "adjustedEnd": "0:00:32.44",
+                "start": "0:00:29.8",
+                "end": "0:00:32.44"
+              },
+              {
+                "adjustedStart": "0:00:32.68",
+                "adjustedEnd": "0:00:37.76",
+                "start": "0:00:32.68",
+                "end": "0:00:37.76"
+              },
+              {
+                "adjustedStart": "0:00:37.96",
+                "adjustedEnd": "0:00:41.88",
+                "start": "0:00:37.96",
+                "end": "0:00:41.88"
+              },
+              {
+                "adjustedStart": "0:00:44.08",
+                "adjustedEnd": "0:00:49.68",
+                "start": "0:00:44.08",
+                "end": "0:00:49.68"
+              },
+              {
+                "adjustedStart": "0:00:49.96",
+                "adjustedEnd": "0:00:54.88",
+                "start": "0:00:49.96",
+                "end": "0:00:54.88"
+              },
+              {
+                "adjustedStart": "0:00:55.08",
+                "adjustedEnd": "0:00:59.88",
+                "start": "0:00:55.08",
+                "end": "0:00:59.88"
+              },
+              {
+                "adjustedStart": "0:01:00.04",
+                "adjustedEnd": "0:01:13.6",
+                "start": "0:01:00.04",
+                "end": "0:01:13.6"
+              },
+              {
+                "adjustedStart": "0:01:13.88",
+                "adjustedEnd": "0:01:20.88",
+                "start": "0:01:13.88",
+                "end": "0:01:20.88"
+              },
+              {
+                "adjustedStart": "0:01:21.08",
+                "adjustedEnd": "0:01:23.32",
+                "start": "0:01:21.08",
+                "end": "0:01:23.32"
+              },
+              {
+                "adjustedStart": "0:01:23.52",
+                "adjustedEnd": "0:01:25.88",
+                "start": "0:01:23.52",
+                "end": "0:01:25.88"
+              },
+              {
+                "adjustedStart": "0:01:28.4",
+                "adjustedEnd": "0:01:34.32",
+                "start": "0:01:28.4",
+                "end": "0:01:34.32"
+              },
+              {
+                "adjustedStart": "0:01:34.36",
+                "adjustedEnd": "0:01:39",
+                "start": "0:01:34.36",
+                "end": "0:01:39"
+              },
+              {
+                "adjustedStart": "0:01:44.08",
+                "adjustedEnd": "0:01:50.28",
+                "start": "0:01:44.08",
+                "end": "0:01:50.28"
+              },
+              {
+                "adjustedStart": "0:01:50.44",
+                "adjustedEnd": "0:01:56.52",
+                "start": "0:01:50.44",
+                "end": "0:01:56.52"
+              },
+              {
+                "adjustedStart": "0:01:58.64",
+                "adjustedEnd": "0:02:05.68",
+                "start": "0:01:58.64",
+                "end": "0:02:05.68"
+              },
+              {
+                "adjustedStart": "0:02:08.04",
+                "adjustedEnd": "0:02:08.88",
+                "start": "0:02:08.04",
+                "end": "0:02:08.88"
+              },
+              {
+                "adjustedStart": "0:02:09.12",
+                "adjustedEnd": "0:02:10.6",
+                "start": "0:02:09.12",
+                "end": "0:02:10.6"
+              },
+              {
+                "adjustedStart": "0:02:13.56",
+                "adjustedEnd": "0:02:16.44",
+                "start": "0:02:13.56",
+                "end": "0:02:16.44"
+              },
+              {
+                "adjustedStart": "0:02:38.8",
+                "adjustedEnd": "0:02:39.44",
+                "start": "0:02:38.8",
+                "end": "0:02:39.44"
+              },
+              {
+                "adjustedStart": "0:02:39.96",
+                "adjustedEnd": "0:02:41.44",
+                "start": "0:02:39.96",
+                "end": "0:02:41.44"
+              },
+              {
+                "adjustedStart": "0:02:43.52",
+                "adjustedEnd": "0:02:46.44",
+                "start": "0:02:43.52",
+                "end": "0:02:46.44"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "name": "Speaker #2",
+            "instances": [
+              {
+                "adjustedStart": "0:00:42.04",
+                "adjustedEnd": "0:00:43.44",
+                "start": "0:00:42.04",
+                "end": "0:00:43.44"
+              },
+              {
+                "adjustedStart": "0:01:26.12",
+                "adjustedEnd": "0:01:28.32",
+                "start": "0:01:26.12",
+                "end": "0:01:28.32"
+              },
+              {
+                "adjustedStart": "0:01:39.44",
+                "adjustedEnd": "0:01:41.44",
+                "start": "0:01:39.44",
+                "end": "0:01:41.44"
+              },
+              {
+                "adjustedStart": "0:01:41.6",
+                "adjustedEnd": "0:01:43.52",
+                "start": "0:01:41.6",
+                "end": "0:01:43.52"
+              },
+              {
+                "adjustedStart": "0:02:08.88",
+                "adjustedEnd": "0:02:09.12",
+                "start": "0:02:08.88",
+                "end": "0:02:09.12"
+              },
+              {
+                "adjustedStart": "0:02:11.04",
+                "adjustedEnd": "0:02:11.32",
+                "start": "0:02:11.04",
+                "end": "0:02:11.32"
+              },
+              {
+                "adjustedStart": "0:02:11.32",
+                "adjustedEnd": "0:02:12.04",
+                "start": "0:02:11.32",
+                "end": "0:02:12.04"
+              },
+              {
+                "adjustedStart": "0:02:12.12",
+                "adjustedEnd": "0:02:13.28",
+                "start": "0:02:12.12",
+                "end": "0:02:13.28"
+              },
+              {
+                "adjustedStart": "0:02:13.28",
+                "adjustedEnd": "0:02:13.56",
+                "start": "0:02:13.28",
+                "end": "0:02:13.56"
+              },
+              {
+                "adjustedStart": "0:02:16.84",
+                "adjustedEnd": "0:02:19.56",
+                "start": "0:02:16.84",
+                "end": "0:02:19.56"
+              },
+              {
+                "adjustedStart": "0:02:20.08",
+                "adjustedEnd": "0:02:20.76",
+                "start": "0:02:20.08",
+                "end": "0:02:20.76"
+              },
+              {
+                "adjustedStart": "0:02:20.88",
+                "adjustedEnd": "0:02:24.12",
+                "start": "0:02:20.88",
+                "end": "0:02:24.12"
+              },
+              {
+                "adjustedStart": "0:02:24.36",
+                "adjustedEnd": "0:02:28",
+                "start": "0:02:24.36",
+                "end": "0:02:28"
+              },
+              {
+                "adjustedStart": "0:02:28.28",
+                "adjustedEnd": "0:02:36.12",
+                "start": "0:02:28.28",
+                "end": "0:02:36.12"
+              },
+              {
+                "adjustedStart": "0:02:36.52",
+                "adjustedEnd": "0:02:38.2",
+                "start": "0:02:36.52",
+                "end": "0:02:38.2"
+              },
+              {
+                "adjustedStart": "0:02:39.44",
+                "adjustedEnd": "0:02:39.96",
+                "start": "0:02:39.44",
+                "end": "0:02:39.96"
+              },
+              {
+                "adjustedStart": "0:02:41.92",
+                "adjustedEnd": "0:02:43.4",
+                "start": "0:02:41.92",
+                "end": "0:02:43.4"
+              },
+              {
+                "adjustedStart": "0:02:48.08",
+                "adjustedEnd": "0:02:49.36",
+                "start": "0:02:48.08",
+                "end": "0:02:49.36"
+              },
+              {
+                "adjustedStart": "0:02:50.24",
+                "adjustedEnd": "0:02:55.4",
+                "start": "0:02:50.24",
+                "end": "0:02:55.4"
+              },
+              {
+                "adjustedStart": "0:02:56.16",
+                "adjustedEnd": "0:02:59.68",
+                "start": "0:02:56.16",
+                "end": "0:02:59.68"
+              }
+            ]
+          }
+        ],
+        "textualContentModeration": {
+          "id": 0,
+          "bannedWordsCount": 0,
+          "bannedWordsRatio": 0,
+          "instances": []
+        },
+        "statistics": {
+          "correspondenceCount": 17,
+          "speakerTalkToListenRatio": {
+            "1": 0.732,
+            "2": 0.267
+          },
+          "speakerLongestMonolog": {
+            "1": 40,
+            "2": 19
+          },
+          "speakerNumberOfFragments": {
+            "1": 27,
+            "2": 18
+          },
+          "speakerWordCount": {
+            "1": 322,
+            "2": 126
+          }
+        },
+        "sourceLanguageConfidence": -1
+      },
+      "thumbnailId": "96581e75-6fc8-4cc5-bde1-fd2e0489b85e",
+      "width": 1280,
+      "height": 720,
+      "detectSourceLanguage": true,
+      "languageAutoDetectMode": "Multi",
+      "sourceLanguage": null,
+      "sourceLanguages": [
+        "en-US",
+        "de-DE"
+      ],
+      "language": null,
+      "languages": [
+        "en-US",
+        "de-DE"
+      ],
+      "indexingPreset": "Default",
+      "streamingPreset": "SingleBitrate",
+      "linguisticModelId": "00000000-0000-0000-0000-000000000000",
+      "personModelId": "00000000-0000-0000-0000-000000000000",
+      "logoGroupId": null,
+      "isAdult": false,
+      "excludedAIs": [
+        "Faces",
+        "Celebrities",
+        "KnownPeople",
+        "ShotType"
+      ],
+      "isSearchable": true,
+      "publishedUrl": "https://api.videoindexer.ai/internals/Trial/Accounts/113684dd-64ee-468c-8ae1-59d4b16cf4f9/Videos/ht89darckj/streaming-manifest/manifest.m3u8",
+      "publishedProxyUrl": null,
+      "viewToken": null
+    }
+  ],
+  "videosRanges": [
+    {
+      "videoId": "ht89darckj",
+      "range": {
+        "start": "0:00:00",
+        "end": "0:03:01.6399999"
+      }
+    }
+  ]
+}
